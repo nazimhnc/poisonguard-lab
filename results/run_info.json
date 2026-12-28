@@ -1,0 +1,42 @@
+{
+  "finished_utc": "2026-11-21T13:09:19+00:00",
+  "minutes": 3.2,
+  "quick": false,
+  "settings": {
+    "POISON_RATES": [
+      0.0,
+      0.05,
+      0.1,
+      0.2,
+      0.3,
+      0.4
+    ],
+    "SEEDS": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "TRAIN_SAMPLE_SIZE": 20000,
+    "MODELS": [
+      "random_forest",
+      "logistic_regression"
+    ],
+    "ATTACKS": [
+      "random_flip",
+      "targeted_flip"
+    ],
+    "DEFENSES": [
+      "none",
+      "knn_relabel",
+      "cv_filter",
+      "outlier_filter"
+    ]
+  },
+  "python": "3.14.6",
+  "numpy": "2.5.5",
+  "pandas": "3.1.1",
+  "scikit_learn": "1.9.1",
+  "machine": "Darwin arm64"
+}

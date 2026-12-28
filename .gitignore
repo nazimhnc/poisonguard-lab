@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# The dataset is downloaded by `make data` (not stored in the repo)
+data/raw/
+
+# Quick-run output (the full results in results/ ARE committed)
+results/quick/
+
+# Mac
+.DS_Store
